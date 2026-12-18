@@ -1,0 +1,311 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{zref-totpages} % gives \ztotpages (last page number) for the footer
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Footer shown on the last page only.
+\fancyfoot[L]{\ifnum\value{page}=\ztotpages
+  \footnotesize Date: \today\ $|$
+  \href{https://abdihere.github.io/abdihere/cv/}{Latest version}
+\fi}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+\addtolength{\textheight}{0.1in} % fits one more line on page 1
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Muhammad Abdi} \\ \vspace{1pt}
+
+    \href{mailto:abdisayshi@gmail.com}{abdisayshi@gmail.com} $|$
+    \href{https://www.linkedin.com/in/abdihere/}{LinkedIn} $|$
+    \href{https://github.com/abdihere}{GitHub} $|$
+    \href{https://orcid.org/0009-0004-1880-6579}{ORCID} $|$
+    \href{https://osf.io/9d4ej/}{OSF} $|$
+    \href{https://researchgate.net/profile/Muhammad-Abdi-3}{ResearchGate}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {\href{https://modares.ac.ir}{Tarbiat Modares University}}{Tehran, IR}
+      {M.S. Cognitive Science}{Sep. 2024 -- Present}
+      \resumeItemListStart
+        \resumeItem{Thesis: {Human Alignment of Face Recognition Models in Facial Social Impressions}}
+        \resumeItem{Supervisor: \href{https://scholar.google.com/citations?user=xqr58QoAAAAJ}{Dr. Z. Bahmani Dehkordi}}
+        \resumeItem{GPA: 19.38/20.00 ($\approx$ 3.93/4.00)}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {\href{https://sbu.ac.ir}{Shahid Beheshti University}}{Tehran, IR}
+      {B.S. Psychology}{Sep. 2020 -- Jul. 2024}
+      \resumeItemListStart
+        \resumeItem{GPA: 15.69/20.00 ($\approx$ 3.10/4.00)}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------RESEARCH OUTPUTS-----------
+\section{Research Outputs}
+  \resumeSubHeadingListStart
+
+    % ---- Registered Studies ----
+    \resumeSubSubheading{Registered Studies}{}
+    \resumeItemListStart
+
+      \resumeItem{\textbf{M. Abdi}, \href{https://www.linkedin.com/in/sobhan-hojjati99/}{S. Hojjati}, \href{https://scholar.google.com/citations?user=xqr58QoAAAAJ}{Z. Bahmani Dehkordi}. Human alignment of face recognition models in facial social impressions. \textit{Preregistration}, Nov. 2026. [\href{https://osf.io/evgjc/overview}{OSF} $|$ \href{https://github.com/abdihere/Human-alignment-of-face-recognition-models-in-facial-social-impressions}{GitHub}]}
+
+      % TODO: OSF LINK
+      \resumeItem{\textbf{M. Abdi}, \href{https://www.linkedin.com/in/rosita-jamalzade-b00a4b437/}{R. Jamalzadeh}, \href{https://www.linkedin.com/in/pedirad/}{P. Hamidi Rad}, \href{https://www.linkedin.com/in/zahra-ghazi-62658721b/}{Z. Ghazi}. Hesitation in mouse perceptual decisions. \textit{Preregistration}, Dec. 2026. [\href{}{OSF} $|$ \href{https://github.com/abdihere/Hesitation-in-mouse-perceptual-decisions}{GitHub}]}
+
+    \resumeItemListEnd
+
+    % ---- Conference presentations ----
+    \resumeSubSubheading{Conference Presentations}{}
+    \resumeItemListStart
+
+      % TODO: ARTICLE BOOKLET
+      \resumeItem{\textbf{M. Abdi}, \href{https://www.linkedin.com/in/rosita-jamalzade-b00a4b437/}{R. Jamalzadeh}, \href{https://www.linkedin.com/in/pedirad/}{P. Hamidi Rad}, \href{https://www.linkedin.com/in/zahra-ghazi-62658721b/}{Z. Ghazi}, \href{https://www.linkedin.com/in/aliaslefathi/}{A. Aslefathi}. Can wheel-movement hesitation predict errors in mouse perceptual decisions? A cross-validated IBL reanalysis. Poster presentation, \href{https://bcncongress.ir/}{15th Basic and Clinical Neuroscience Congress (BCNC2026)}, Tehran, Iran, Dec. 2026. [\href{}{Article booklet}]}
+
+    \resumeItemListEnd
+
+    % ---- In preparation ----
+    \resumeSubSubheading{In Preparation}{}
+    \resumeItemListStart
+
+      \resumeItem{\textbf{M. Abdi}, \href{https://scholar.google.com/citations?user=xqr58QoAAAAJ}{Z. Bahmani Dehkordi}, \href{https://medicine.utah.edu/faculty/behrad-noudoost}{B. Noudoost}. Decoding visual and working-memory information from MT spike and LFP signals. \textit{In preparation.}}
+
+      \resumeItem{\href{https://www.linkedin.com/in/mahta-imani-b40106341/}{M. Imani}, \href{https://www.linkedin.com/in/paria-fami-tafreshi-57b339246/}{P. Fami Tafreshi}, \textbf{M. Abdi}, \href{https://www.linkedin.com/in/pouya-jadidi-9a2620321/}{P. Jadidi}, \href{https://scholar.google.com/citations?user=TyXt5a0AAAAJ}{H. Farahani}, \href{https://scholar.google.com/citations?user=B6Zp7GYAAAAJ}{A. Shojaei}, \href{https://scholar.google.com/citations?user=DRM_NWsAAAAJ}{J. Mirnajafi-Zadeh}. Olfactory epithelium stimulation modulates memory performance and neural oscillatory dynamics in PTZ-kindled mice: Contribution of the ventral tegmental area. \textit{In preparation.}}
+
+    \resumeItemListEnd
+
+    % ---- Software ----
+    \resumeSubSubheading{Software}{}
+    \resumeItemListStart
+
+      \resumeItem{\textbf{Trita BioDAC}: Open-source Python driver, GUI, and recording suite replacing legacy MATLAB software for the lab's BioDAC recording and stimulation device on Windows and Linux. \textit{In development.} [\href{https://github.com/abdihere/Trita-BioDAC-ES1782}{GitHub}]}
+
+      \resumeItem{\textbf{OpenLabVision}: Open-source behavior tracking validated against EthoVision. \textit{In development.} [\href{https://github.com/abdihere/OpenLabVision}{GitHub}]}
+
+      \resumeItem{\textbf{OpenLabManager}: Lab-management software that records researchers, projects, subjects, and experiment logs. \textit{In development.} [\href{https://github.com/abdihere/OpenLabManager}{GitHub}]}
+
+      \resumeItem{\textbf{RedLED}: Firmware for a custom ARM-based light-stimulus circuit and Python event-marker program for synchronized EEG recording (serial port). \textit{In development.} [\href{https://github.com/abdihere/RedLED}{GitHub}]}
+
+    \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Research Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {\href{https://neurotechnologylab.ir}{Neurotechnology Lab}}{\href{https://modares.ac.ir}{Tarbiat Modares University}}
+      {Researcher, System Administration}{Jun. 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{PI: \href{https://scholar.google.com/citations?user=xqr58QoAAAAJ}{Dr. Z. Bahmani Dehkordi}}
+        % TODO: GITHUB
+        \resumeItem{Administer the lab's compute infrastructure (10 systems and network) for 20+ members [\href{DOCS_URL}{Docs}]}
+        \resumeItem{Maintain reproducible computational workflows and shared analysis environments across lab systems}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {\href{https://neuroplasticitylab.ir/}{Brain Stimulation and Neuroplasticity Lab}}{\href{https://modares.ac.ir}{Tarbiat Modares University}}
+      {Research Assistant}{Sep. 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{PI: \href{https://scholar.google.com/citations?user=DRM_NWsAAAAJ}{Prof. J. Mirnajafi-Zadeh}}
+        \resumeItem{Performed, under supervision, stereotaxic surgery, electrode fabrication and implantation, electrical stimulation, in vivo recordings, animal handling, and behavioral testing (Y-maze, elevated plus-maze, home-cage, Barnes, shuttle-box) in rodents}
+        \resumeItem{Rewrote the core recording and stimulation software for the lab's BioDAC device, porting it from MATLAB to Python and adding synchronized video recording (Trita BioDAC; see Software)}
+        \resumeItem{Developed the Python video-analysis modules (Y-maze, home-cage, open-field tests) that became OpenLabVision (see Software)}
+        \resumeItem{Carried out secondary analyses of electrophysiology data and maintained the stimulation and recording devices}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Thesis EEG Study}{\href{https://modares.ac.ir}{Tarbiat Modares University}}
+      {Technical Collaborator}{Sep. 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Supervisor: \href{https://scholar.google.com/citations?user=B6Zp7GYAAAAJ}{Dr. A. Shojaei}}
+        \resumeItem{Contributed to ``Effects of Multisensory Gamma Stimulation on Cognitive Performance Following Acute Partial Sleep Deprivation: A Behavioral and EEG Study'' (\href{https://www.linkedin.com/in/fatemeh-zakeri-fardi-aa50b4285}{F. Zakerifardi}'s master's thesis)}
+        \resumeItem{Programmed the microcontroller of a custom ARM-based circuit that delivers the light stimulus, and wrote the Python program that sends event time markers to the EEG system over a serial port (RedLED; see Software)}
+        \resumeItem{Assisted with EEG acquisition}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------TEACHING-----------
+\section{Teaching}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Signal Processing and Machine Learning Classes}{\href{https://modares.ac.ir}{Tarbiat Modares University}}
+      {Instructor}{Dec. 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Teach two weekly classes (theory and hands-on programming) on signal processing (MATLAB) and machine learning (Python) to about 20 master's, PhD, and postdoctoral researchers in physiology, electrical engineering, and cognitive science}
+        % TODO: GitHub
+        \resumeItem{Prepare and curate the teaching materials [Docs]}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Teaching Assistant}{\href{https://modares.ac.ir}{Tarbiat Modares University}}
+      {M.S. Cognitive Science Course -- Cognitive Modeling}{Jan. 2027 -- Jun. 2027 (expected)}
+      \resumeItemListStart
+        \resumeItem{Instructor: \href{https://scholar.google.com/citations?user=xqr58QoAAAAJ}{Dr. Z. Bahmani Dehkordi}}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------VOLUNTEER-----------
+\section{Volunteer Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {\href{https://modares.ac.ir}{Tarbiat Modares University}}{Tehran, IR}
+      {Volunteer Developer, \href{https://neurotechnologylab.ir}{Neurotechnology Lab} and \href{https://neuroplasticitylab.ir/}{Brain Stimulation and Neuroplasticity Lab}}{Jun. 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Designed and built the websites of both labs: \href{https://neurotechnologylab.ir}{neurotechnologylab.ir} and \href{https://neuroplasticitylab.ir/}{neuroplasticitylab.ir}}
+        \resumeItem{Developed Certificate QR Generator, an open-source Python package that automates course certificate generation with QR codes for online verification; used for the Fundamentals of Cellular Electrophysiology course certificates [\href{https://github.com/abdihere/certificate-qr-generator}{GitHub}]}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {\href{https://modares.ac.ir}{Tarbiat Modares University}}{Tehran, IR}
+      {Interviewer, Disaster and Humanitarian Relief}{Jul. 2025 -- Aug. 2025}
+      \resumeItemListStart
+        \resumeItem{Conducted qualitative interviews with students for a research project on students' mental health after the 12-day war in Iran (2025)}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+% Keep only what you can defend in an interview.
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming and Scientific Computing}{: Python, MATLAB} \\
+     \textbf{Statistical Modeling and Machine Learning}{: Ridge regression, cross-validation, bootstrap inference, preregistered analysis} \\
+     \textbf{Neural Data and Signal Processing}{: EEG acquisition, electrophysiology analysis, signal processing} \\
+     \textbf{Behavioral and Video Analysis}{: Python-based tracking and analysis (Y-maze, home-cage, open-field)} \\
+     \textbf{Hardware and Embedded Systems}{: ARM microcontroller programming, serial event-marker interfacing} \\
+     \textbf{Systems and Infrastructure}{: Linux administration, Ansible, Prometheus, Grafana, Git} \\
+     \textbf{Experimental Neuroscience}{: Stereotaxic surgery, electrode fabrication, in vivo recording and stimulation (rodents), behavioral assays}
+    }}
+ \end{itemize}
+
+%-----------AWARDS-----------
+\section{Awards and Honors}
+  \resumeSubHeadingListStart
+
+    \resumeSubSubheading{Ranked 9th in national Master of Cognitive Science entry exam}{May 2024}
+
+    \resumeSubSubheading{Ranked in the top 1.7\% in the national university entrance exam (Mathematics and Physics track)}{Aug. 2020}
+
+  \resumeSubHeadingListEnd
+
+%-----------CERTIFICATES-----------
+\section{Certificates}
+  \resumeSubHeadingListStart
+    \resumeSubSubheading{Fundamentals of Cellular Electrophysiology, \href{https://neuroplasticitylab.ir/}{Brain Stimulation and Neuroplasticity Lab} [\href{https://neuroplasticitylab.ir/certificates/ephys2026/?id=EP26-659X-BW6W}{Certificate}]}{Nov. 2026}
+    \resumeSubSubheading{NeuroCONNECT Summer School in Computational Neuroscience, \href{https://lets-connect.org}{CONNECT} [\href{https://lets-connect.org/cert.html?id=NC2026-ZR4R-Y3W8}{Certificate}]}{Aug. 2026}
+  \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}

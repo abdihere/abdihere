@@ -1,0 +1,54 @@
+name: Build site and publish to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # latexmk reruns pdflatex as needed, so the "last page only" footer resolves correctly
+      - name: Compile CV
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: resume.tex
+          working_directory: cv
+
+      # The whole site is replaced on every deploy, so everything that should be
+      # online (CV now, blog later) must be copied into site/ in this job.
+      - name: Prepare site
+        run: |
+          mkdir -p site/cv
+          cp cv/resume.pdf site/cv/resume.pdf
+          # https://abdihere.github.io/abdihere/cv/ opens the latest PDF
+          echo '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=resume.pdf"><a href="resume.pdf">Latest CV</a>' > site/cv/index.html
+          # TODO (blog): build the blog here and copy its output into site/ (not site/cv/)
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
